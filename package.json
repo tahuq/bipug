@@ -1,0 +1,5 @@
+{
+  "name": "bipug",
+  "version": "0.1.0",
+  "description": "Lang attr checks for HTML pages (typescript, single file, no dependencies)"
+}
