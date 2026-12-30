@@ -1,6 +1,6 @@
-# bipug
+# fufur
 
-Use bipug when you want lang attr on HTML pages to fail loudly in CI instead of quietly in production.
+fufur, the jabutev release, is a tool for when you want lang attr on HTML pages to fail loudly in CI instead of quietly in production.
 
 Lang attr checks for HTML pages (typescript, single file, no dependencies)
 
@@ -12,7 +12,7 @@ Lang attr checks for HTML pages (typescript, single file, no dependencies)
 ## Quick start
 
 ```sh
-npx bipug sample.html
+npx fufur sample.html
 ```
 
 From code:
@@ -77,13 +77,13 @@ Browsers repair broken markup differently than strict parsers. Heading levels ar
 ## Example run
 
 ```
-[FIXABLE] bipug page=1 browsers repair broken markup differently than strict parser
-[OK] bipug page=2 heading levels are often skipped, which hurts navigation for
-[OK] bipug page=3 inline event handlers block a strict content security policy
-[WARN] bipug page=4 relative links resolve against the base element when one is 
-[FIXABLE] bipug page=5 the lang attribute affects hyphenation and screen reader voi
-[OK] bipug page=6 a canonical link only helps when it points to a reachable pa
-[WARN] bipug page=7 browsers repair broken markup differently than strict parser
+[FIXABLE] fufur page=1 browsers repair broken markup differently than strict parser
+[OK] fufur page=2 heading levels are often skipped, which hurts navigation for
+[OK] fufur page=3 inline event handlers block a strict content security policy
+[WARN] fufur page=4 relative links resolve against the base element when one is 
+[FIXABLE] fufur page=5 the lang attribute affects hyphenation and screen reader voi
+[OK] fufur page=6 a canonical link only helps when it points to a reachable pa
+[WARN] fufur page=7 browsers repair broken markup differently than strict parser
 ```
 
 ## How it is tested
